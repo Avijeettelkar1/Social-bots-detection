@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+env/
+
+# Model artifacts (large binary files)
+backend/saved_model/*.pt
+backend/saved_model/*.pkl
+
+# Dataset (generated on the fly)
+backend/data/dataset.csv
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
